@@ -1,0 +1,66 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Front Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+    }
+    h1 {
+      font-size: 50px;
+      margin-bottom: 40px;
+
+      text-shadow: 2px 2px 5px black;
+    }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .buttons a {
+      text-decoration: none; /* removes underline */
+    }
+    .buttons button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: green;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+ width: 200px;
+    }
+    .buttons button:hover {
+      background: skyblue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="color: orangered;">Welcome to Our Restaurant</h1>
+  
+  <div class="buttons">
+    <a href="home.html"><button>Home</button></a>
+    <a href="resturantmenu2.html"><button>Menu</button></a>
+    <a href="features.html"><button>Features</button></a>
+    <a href="aboutus.html"><button>About</button></a>
+    <a href="contactus.html"><button>Contact Us</button></a>
+  </div>
+
+</body>
+</html>

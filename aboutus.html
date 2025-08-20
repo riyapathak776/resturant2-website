@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features - Restaurant</title>
+  <style>
+     .buttons button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: green;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+        width: 200px;
+    }
+    .buttons button:hover {
+      background: skyblue;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url("https://images.unsplash.com/photo-1528605248644-14dd04022da1") no-repeat center center/cover;
+      color: #333;
+    }
+ nav {
+      background: orange;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+      color: orange;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 20px;
+      margin-top: 20px;
+    }
+    .feature-box {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .feature-box:hover {
+      transform: translateY(-5px);
+    }
+    .feature-box h3 {
+      color: darkorange;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+ 
+<div class="buttons">
+    <a href="home.html"><button>Home</button></a>
+    <a href="resturantmenu2.html"><button>Menu</button></a>
+    <a href="features.html"><button>Features</button></a>
+    <a href="aboutus.html"><button>About</button></a>
+    <a href="contactus.html"><button>Contact Us</button></a>
+  </div>
+<div class="container">
+    <h1>About Our Restaurant</h1>
+    <p>
+      Welcome to our restaurant! We pride ourselves on serving delicious food, 
+      offering warm hospitality, and creating a memorable dining experience for every guest.  
+      Our team of chefs crafts dishes from fresh ingredients with love and care.
+    </p>
+    <p>
+      Whether you're here for a family dinner, a romantic date, or a celebration with friends, 
+      our restaurant is the perfect place to enjoy great food and make lasting memories.
+    </p>
+
+    <div class="highlights">
+      <div class="highlight">
+        <h3>📖 Our Story</h3>
+        <p>
+          Established in 2010, we started as a small family-owned restaurant and have grown into 
+          a popular dining destination while keeping our traditional values intact.
+        </p>
+      </div>
+      <div class="highlight">
+        <h3>🎯 Our Mission</h3>
+        <p>
+          To serve high-quality food with exceptional service, bringing joy to our customers 
+          and supporting local farmers by using fresh, locally-sourced ingredients.
+        </p>
+      </div>
+      <div class="highlight">
+        <h3>💡 Our Values</h3>
+        <p>
+          We believe in hospitality, sustainability, and passion for food. Our values guide us 
+          to provide a dining experience that guests will cherish.
+        </p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
